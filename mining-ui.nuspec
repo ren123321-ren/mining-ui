@@ -7,7 +7,7 @@
          <authors>大创小组</authors> <!-- 添加这一行 -->
          <owners>大创小组</owners>
          <licenseUrl>http://opensource.org/licenses/MIT</licenseUrl>
-         <projectUrl>https://github.com/yourusername/mining-ui</projectUrl>
+         <projectUrl>https://github.com/ren123321-ren/mining-ui.git</projectUrl>
          <description>一个基于 Vue 和 Electron 的数据可视化和管理应用。</description> <!-- 添加这一行 -->
          <tags>electron vue</tags>
        </metadata>
